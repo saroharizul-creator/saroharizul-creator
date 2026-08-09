@@ -1,9 +1,9 @@
 <div align="center">
-# Hi, I'm Rizul Saroha 👋
+# Hi, <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> I'm Rizul Saroha 👋
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Machine+learning+intern;Learning+DSA+%7C+ML;Passionate+about+Data+Science" />
 
-</div
+</div>
 
 I'm a **BTech AIML student** passionate about building practical machine learning solutions, data-driven applications, and intelligent analytics systems.
 
