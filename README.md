@@ -5,6 +5,7 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=Machine+learning+intern;Learning+DSA+%7C+ML;Passionate+about+Data+Science" />
 
 </div>
+
 ---
 
 ## 🚀 About Me
