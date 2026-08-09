@@ -158,10 +158,8 @@ Production-Ready AI Systems
 
 I'm always interested in connecting with people working in **AI, Machine Learning, Data Science, and Software Engineering**.
 
-- 💼 LinkedIn: [Add your LinkedIn profile](https://www.linkedin.com/)
-- 🐙 GitHub: [Rizul Saroha](https://github.com/)
-- 📧 Email: Add your professional email
-
+- 💼 LinkedIn: [Add your LinkedIn profile](https://www.linkedin.com/in/rizul-singh-18a573344/)
+- 📧 Email: saroharizul@gmail.com
 ---
 
 ⭐ **If you find my projects interesting, feel free to explore my repositories and follow my journey in AI/ML!**
