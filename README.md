@@ -158,7 +158,7 @@ Production-Ready AI Systems
 
 I'm always interested in connecting with people working in **AI, Machine Learning, Data Science, and Software Engineering**.
 
-- 💼 LinkedIn: [Add your LinkedIn profile](https://www.linkedin.com/in/rizul-singh-18a573344/)
+- 💼 LinkedIn: [Rizul](https://www.linkedin.com/in/rizul-singh-18a573344/)
 - 📧 Email: saroharizul@gmail.com
 ---
 
