@@ -7,9 +7,7 @@
 </div>
 
 ---
-
 ## 🚀 About Me
-
 - 🎓 BTech student specializing in **Artificial Intelligence & Machine Learning**
 - 💼 Completed a **6-week internship at ReadyNest Corp**
 - 🤖 Interested in **Machine Learning, Data Science, AI, and Predictive Analytics**
@@ -21,14 +19,12 @@
 ---
 
 ## 💼 Internship Experience
-
 ### ReadyNest Corp — AI/ML Intern
 **6-Week Internship | June 15, 2026 – July 24, 2026**
 
 During my internship, I worked on real-world data and machine learning scenarios and strengthened my practical development skills.
 
 ### Key Work
-
 - 📊 Dataset Analysis and Reporting
 - 👥 Customer Insights & Recommendation
 - 🧹 Data preprocessing and preparation
